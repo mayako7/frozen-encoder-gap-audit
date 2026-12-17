@@ -1,3 +1,4 @@
+from pathlib import Path
 """
 V11.6 Module C - Step 2a: Independent CLINC150 Data Preparation Process
 - Downloads official clinc/oos-eval data/data_full.json (no model loading, no predictions).
@@ -16,7 +17,7 @@ from datetime import datetime, timezone
 import numpy as np
 import pandas as pd
 
-ROOT = r"C:\Users\Augustus\.gemini\antigravity\scratch\clinical-multimodal-audit"
+ROOT = os.environ.get("PROJECT_ROOT", str(Path(__file__).resolve().parents[2]))
 DATA_DIR = os.path.join(ROOT, "data", "raw", "v11_6", "clinc150")
 LOCK_DIR = os.path.join(ROOT, "outputs", "v11_6", "00_lock")
 os.makedirs(DATA_DIR, exist_ok=True)

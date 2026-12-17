@@ -1,3 +1,4 @@
+from pathlib import Path
 """
 V11.6 Module B — MassiveIntent Counterfactual Scale Swap & Downstream User Matrix.
 Strictly obeys V11.6-Gemini.md Section 3:
@@ -27,7 +28,7 @@ import numpy as np
 import pandas as pd
 from sklearn.linear_model import LogisticRegression
 
-ROOT = r"C:\Users\Augustus\.gemini\antigravity\scratch\clinical-multimodal-audit"
+ROOT = os.environ.get("PROJECT_ROOT", str(Path(__file__).resolve().parents[2]))
 OUT6 = os.path.join(ROOT, "outputs", "v11_6")
 KIT6 = os.path.join(OUT6, "kit")
 B_OUT = os.path.join(OUT6, "B_scale")

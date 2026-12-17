@@ -1,3 +1,4 @@
+from pathlib import Path
 """
 V11.6 Module C - Step 2c: Strict Dev-Only Process 1 (CLINC150)
 - Installs sys.addaudithook blocking ANY access to CLINC150 test files/embeddings.
@@ -40,7 +41,7 @@ import pandas as pd
 from sklearn.exceptions import ConvergenceWarning
 from sklearn.linear_model import LogisticRegression
 
-ROOT = r"C:\Users\Augustus\.gemini\antigravity\scratch\clinical-multimodal-audit"
+ROOT = os.environ.get("PROJECT_ROOT", str(Path(__file__).resolve().parents[2]))
 sys.path.insert(0, os.path.join(ROOT, "outputs", "v11_6", "kit"))
 import design116
 

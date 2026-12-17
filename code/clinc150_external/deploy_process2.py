@@ -1,3 +1,4 @@
+from pathlib import Path
 """
 V11.6 Module C - Step 2d: Strict Deploy Process 2 (CLINC150) + Independent Recomputer & Secondary Analyses
 - Verifies c_dev_locked.sha256 BEFORE touching test data.
@@ -34,7 +35,7 @@ import pandas as pd
 from sklearn.exceptions import ConvergenceWarning
 from sklearn.linear_model import LogisticRegression
 
-ROOT = r"C:\Users\Augustus\.gemini\antigravity\scratch\clinical-multimodal-audit"
+ROOT = os.environ.get("PROJECT_ROOT", str(Path(__file__).resolve().parents[2]))
 CLINC_DIR = os.path.join(ROOT, "data", "raw", "v11_6", "clinc150")
 EMB_TR_DIR = os.path.join(CLINC_DIR, "embs_train")
 EMB_TE_DIR = os.path.join(CLINC_DIR, "embs_test")

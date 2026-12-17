@@ -3,7 +3,7 @@ import os
 for k in ('OPENBLAS_NUM_THREADS','MKL_NUM_THREADS','OMP_NUM_THREADS'):os.environ[k]='1'
 import numpy as np,pandas as pd, json,os
 from pathlib import Path
-root=Path.home()/'.gemini/antigravity/scratch/clinical-multimodal-audit/outputs'
+root=Path(os.environ.get('PROJECT_OUTPUTS', Path(__file__).resolve().parents[2] / 'outputs'))
 v=root/'v11_5'
 sp=json.loads((v/'00_lock/supplementary_hypothesis_S1.json').read_text(encoding='utf-8-sig'))
 tasks=sp['completeness_control_tasks'];names=sp['models']

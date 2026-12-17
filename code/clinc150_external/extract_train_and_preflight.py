@@ -1,3 +1,4 @@
+from pathlib import Path
 """
 V11.6 Module C - Step 2b: Extract CLINC150 Train Embeddings ONLY + Blind Timing Preflight + run_lock.json
 - Strictly follows scripts/v10_4/step3_mteb_10models_all_tasks.py extraction & pooling.
@@ -28,7 +29,7 @@ import sklearn
 from sklearn.exceptions import ConvergenceWarning
 from sklearn.linear_model import LogisticRegression
 
-ROOT = r"C:\Users\Augustus\.gemini\antigravity\scratch\clinical-multimodal-audit"
+ROOT = os.environ.get("PROJECT_ROOT", str(Path(__file__).resolve().parents[2]))
 sys.path.insert(0, os.path.join(ROOT, "outputs", "v11_6", "kit"))
 import design116
 

@@ -9,13 +9,14 @@ Archived prediction arrays, protocol lock receipts and figures are hosted on Zen
 ```text
 .
 ├── code/
-│   ├── audit_420_pairs/         # Simultaneous 95% intervals across 420 pairs and split-half checks
-│   ├── clinc150_external/       # Prespecified CLINC150 D ⊥ R pipeline (design116.py) and QC scripts
-│   ├── scale_swap/              # MassiveIntent scale-exchange intervention and compensation checks
-│   ├── contemporary_2024_2026/  # 2024-2026 text encoder validation (BGE-M3, Qwen3, EmbeddingGemma, Jina v5)
-│   ├── main_figures/            # Plotting scripts (build_6fig_part1.py, build_6fig_part2.py) and figure CSVs
-│   └── source_data_and_figures/ # Source Data .xlsx builders and Extended Data Figs. 1-6 script
-├── source_data/                 # Standalone Excel Source Data for Main Figs. 1-6 and Extended Data Figs. 1-6
+│   ├── reproduce_core_results.py # Standalone CPU script reproducing all 4 core statistical audits from Zenodo .npz
+│   ├── audit_420_pairs/          # Original 420-pair simultaneous interval and split-half sensitivity scripts
+│   ├── clinc150_external/        # Prespecified CLINC150 D ⊥ R pipeline (design116.py, test116.py) and QC scripts
+│   ├── scale_swap/               # MassiveIntent scale-exchange intervention and compensation checks
+│   ├── contemporary_2024_2026/   # 2024-2026 text encoder validation (BGE-M3, Qwen3, EmbeddingGemma, Jina v5)
+│   ├── main_figures/             # Plotting scripts (build_6fig_part1.py, build_6fig_part2.py) and figure CSVs
+│   └── source_data_and_figures/  # Source Data .xlsx builders and Extended Data Figs. 1-6 script
+├── source_data/                  # Standalone Excel Source Data for Main Figs. 1-6 and Extended Data Figs. 1-6
 ├── requirements.txt
 ├── CITATION.cff
 └── LICENSE
@@ -35,13 +36,13 @@ Run the unit tests for the locked CLINC150 evaluation design:
 python -B code/clinc150_external/test116.py
 ```
 
-Reproduce the primary CLINC150 prespecified table (`J = +0.159 pp`, 95% CI `[0.071, 0.267]`) using `predictions_npz/CLINC150_input.npz` from the Zenodo archive:
+Reproduce all four core statistical results (420-pair simultaneous 95% intervals, prespecified CLINC150 follow-up, 2024-2026 contemporary validation and MassiveIntent downstream user contrasts) directly from the Zenodo `predictions_npz/` directory:
 
 ```bash
-python -B code/clinc150_external/design116.py CLINC150_input.npz out_clinc150
+python -B code/reproduce_core_results.py --zenodo-dir /path/to/zenodo_deposit --out-dir repro_out
 ```
 
-Regenerate Extended Data Figs. 1-6 from the Excel Source Data workbooks:
+Regenerate Extended Data Figs. 1-6 directly from `source_data/`:
 
 ```bash
 python -B code/source_data_and_figures/render_extended_data_figs.py

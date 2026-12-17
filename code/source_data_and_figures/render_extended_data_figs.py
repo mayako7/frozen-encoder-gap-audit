@@ -1,3 +1,4 @@
+from pathlib import Path
 """
 Render all 6 publication-grade Extended Data Figures (183 mm double-column Nature width,
 vector PDF + 300 DPI PNG) matching our exact Option A / NMI visual grammar, reading directly
@@ -11,9 +12,9 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import matplotlib.patches as mpatches
 
-ROOT = r"C:\Users\Augustus\.gemini\antigravity\scratch\clinical-multimodal-audit"
+ROOT = os.environ.get("PROJECT_ROOT", str(Path(__file__).resolve().parents[2]))
 SUB_DIR = os.path.join(ROOT, "outputs", "submission_bundle", "submission_package")
-SD_DIR = os.path.join(SUB_DIR, "Source_Data_Excel")
+SD_DIR = os.path.join(ROOT, "source_data") if os.path.exists(os.path.join(ROOT, "source_data")) else os.path.join(ROOT, "outputs", "submission_bundle", "submission_package", "Source_Data_Excel")
 ED_FIG_DIR = os.path.join(SUB_DIR, "Extended_Data_Figures")
 os.makedirs(ED_FIG_DIR, exist_ok=True)
 

@@ -1,3 +1,4 @@
+from pathlib import Path
 """
 V11.7 Step 2: 10,000-rep Paired Crossed Bootstrap (BOOT_SEED=1170617), 4-Task Bonferroni
 Simultaneous 95% CIs (98.75th pct per task), Historical Anchor Verification, 4 Deliverable Tables,
@@ -14,7 +15,7 @@ from datetime import datetime, timezone
 import numpy as np
 import pandas as pd
 
-ROOT = r"C:\Users\Augustus\.gemini\antigravity\scratch\clinical-multimodal-audit"
+ROOT = os.environ.get("PROJECT_ROOT", str(Path(__file__).resolve().parents[2]))
 OUT_DIR = os.path.join(ROOT, "outputs", "v11_7")
 LOCK_DIR = os.path.join(OUT_DIR, "00_lock")
 CKPT_DIR = os.path.join(OUT_DIR, "checkpoints")

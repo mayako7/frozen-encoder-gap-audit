@@ -1,3 +1,4 @@
+from pathlib import Path
 """
 Build all 12 Nature Portfolio Source Data Excel workbooks (Source_Data_Fig1..6.xlsx and
 Source_Data_Extended_Data_Fig1..6.xlsx) PLUS Extended_Data_Tables.xlsx.
@@ -11,9 +12,9 @@ from openpyxl import Workbook
 from openpyxl.styles import Font, PatternFill, Alignment, Border, Side
 from openpyxl.utils import get_column_letter
 
-ROOT = r"C:\Users\Augustus\.gemini\antigravity\scratch\clinical-multimodal-audit"
+ROOT = os.environ.get("PROJECT_ROOT", str(Path(__file__).resolve().parents[2]))
 KIT_SRC = os.path.join(ROOT, "outputs", "v11_6", "NMI_Figures_Web_Handoff_Kit", "source")
-FA_DIR = r"C:\Users\Augustus\Documents\Codex\2026-12-12\new-chat-3\outputs\final_audit"
+FA_DIR = os.environ.get("FINAL_AUDIT_DIR", str(Path(__file__).resolve().parents[2] / "source_data"))
 SUB_DIR = os.path.join(ROOT, "outputs", "submission_bundle", "submission_package")
 SD_DIR = os.path.join(SUB_DIR, "Source_Data_Excel")
 os.makedirs(SD_DIR, exist_ok=True)

@@ -1,3 +1,4 @@
+from pathlib import Path
 """
 V11.7 Step 0: Download 4 Contemporary Embedding Models + Engineering Preflight + Protocol Lock
 Models:
@@ -22,7 +23,7 @@ import torch
 import torch.nn.functional as F
 from transformers import AutoTokenizer, AutoModel
 
-ROOT = r"C:\Users\Augustus\.gemini\antigravity\scratch\clinical-multimodal-audit"
+ROOT = os.environ.get("PROJECT_ROOT", str(Path(__file__).resolve().parents[2]))
 MODEL_ROOT = os.path.join(ROOT, "data", "raw", "v11_7", "models")
 LOCK_DIR = os.path.join(ROOT, "outputs", "v11_7", "00_lock")
 os.makedirs(MODEL_ROOT, exist_ok=True)

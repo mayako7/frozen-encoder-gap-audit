@@ -1,3 +1,4 @@
+from pathlib import Path
 """
 V11.6 Module D: Independent QC, Invariance & Counterexample Tests, review.md, manifest_v11_6.json, V11.6_review_package.zip
 """
@@ -12,7 +13,7 @@ from datetime import datetime, timezone
 import numpy as np
 import pandas as pd
 
-ROOT = r"C:\Users\Augustus\.gemini\antigravity\scratch\clinical-multimodal-audit"
+ROOT = os.environ.get("PROJECT_ROOT", str(Path(__file__).resolve().parents[2]))
 sys.path.insert(0, os.path.join(ROOT, "outputs", "v11_6", "kit"))
 import design116
 

@@ -1,3 +1,4 @@
+from pathlib import Path
 import os
 import json
 import pandas as pd
@@ -5,7 +6,7 @@ import openpyxl
 from openpyxl.styles import Font, PatternFill, Alignment, Border, Side
 from openpyxl.utils import get_column_letter
 
-ROOT = r"C:\Users\Augustus\.gemini\antigravity\scratch\clinical-multimodal-audit"
+ROOT = os.environ.get("PROJECT_ROOT", str(Path(__file__).resolve().parents[2]))
 KIT = os.path.join(ROOT, "outputs", "submission_bundle", "main_figures_kit", "data")
 SRC = os.path.join(KIT, "source")
 F2D = os.path.join(KIT, "fig2d")

@@ -1,3 +1,4 @@
+from pathlib import Path
 """
 V11.7 Step 1: Extract Embeddings for Locked Contemporary Models (GPU) + Parallel CPU F/T Fitting
 - Reuses EXACT locked 24-episode R_tr / R_va / R_full indices from V11.5 (Banking77, MassiveIntent, Emotion)
@@ -27,7 +28,7 @@ import pandas as pd
 from sklearn.exceptions import ConvergenceWarning
 from sklearn.linear_model import LogisticRegression
 
-ROOT = r"C:\Users\Augustus\.gemini\antigravity\scratch\clinical-multimodal-audit"
+ROOT = os.environ.get("PROJECT_ROOT", str(Path(__file__).resolve().parents[2]))
 LOCK_DIR = os.path.join(ROOT, "outputs", "v11_7", "00_lock")
 EMB_DIR = os.path.join(ROOT, "data", "raw", "v11_7", "embs")
 OUT_DIR = os.path.join(ROOT, "outputs", "v11_7")
