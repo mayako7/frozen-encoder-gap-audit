@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this code or source data, please cite the accompanying manuscript."
+title: "Stable rankings can conceal changes in the performance gaps between frozen encoders"
+authors:
+  - family-names: "Xu"
+    given-names: "Ziang"
+  - family-names: "Cheng"
+    given-names: "Peng"
+version: "1.0.0"
+date-released: "2026-12-17"
+doi: "10.5281/zenodo.25321664"
+repository-code: "https://github.com/mayako7/frozen-encoder-gap-audit"
+license: "MIT"

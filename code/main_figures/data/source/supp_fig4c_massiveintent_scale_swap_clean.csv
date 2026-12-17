@@ -1,0 +1,5 @@
+condition,display_label,multipliers,q_mean,dev_A_pct,dev_B_pct,dev_A_minus_B_pp,dev_A_minus_B_exact_3dec,n_ep_MPNet_wins_of_24
+native,"Native lengths (1, 1)","1, 1",4.8989,71.28,73.08,-1.81,-1.807,1
+both_A,"Both at MPNet scale (1, 1/q)","1, 1/q",4.8989,71.28,63.95,7.32,7.324,24
+both_B,"Both at SimCSE scale (q, 1)","q, 1",4.8989,77.59,73.08,4.5,4.504,24
+exchange,"Exchanged scales (q, 1/q)","q, 1/q",4.8989,77.59,63.95,13.64,13.635,24

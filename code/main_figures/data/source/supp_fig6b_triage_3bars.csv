@@ -1,0 +1,4 @@
+group,recurring_reversals,total_pairs,rate_pct,role
+Benchmark order reversed (P vs W),9,30,30.0,protocol_flagged
+Closest 30 pairs (same task quotas),4,30,13.33,small_gap_baseline
+No benchmark reversal,6,330,1.82,unflagged

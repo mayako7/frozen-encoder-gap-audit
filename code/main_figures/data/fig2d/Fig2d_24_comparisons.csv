@@ -1,0 +1,25 @@
+﻿task,pair_type,model_A,model_B,gF_A_minus_B_pp,gT_A_minus_B_pp,delta_pp,simul95_lo,simul95_hi,unadj95_lo,unadj95_hi,sig_global95,clears_1pp_global95,rank_flip,sig_without_flip,pair_label,display_abs_delta_pp,detected,direction
+Banking77,new_vs_new,bge_m3,qwen3_emb_06b,1.4272,0.8117,-0.6155,-1.6045,0.3734,-1.1851,-0.0541,False,False,False,False,BGE-M3 vs Qwen3,0.62,0,narrower
+MassiveIntent,new_vs_new,bge_m3,qwen3_emb_06b,-6.9127,-5.1936,1.7191,0.6767,2.7614,1.1334,2.2963,True,False,False,True,BGE-M3 vs Qwen3,1.72,1,narrower
+CLINC150,new_vs_new,bge_m3,qwen3_emb_06b,-0.8046,-0.4667,0.338,-1.0093,1.6852,-0.0713,0.7667,False,False,False,False,BGE-M3 vs Qwen3,0.34,0,narrower
+Emotion,new_vs_new,bge_m3,qwen3_emb_06b,-15.5631,-14.8938,0.6693,-0.984,2.3225,-0.535,1.8043,False,False,False,False,BGE-M3 vs Qwen3,0.67,0,narrower
+Banking77,new_vs_new,bge_m3,embeddinggemma_300m,-6.4705,-3.3929,3.0777,2.0887,4.0666,2.5067,3.6661,True,True,False,True,BGE-M3 vs EmbeddingGemma,3.08,1,narrower
+MassiveIntent,new_vs_new,bge_m3,embeddinggemma_300m,-11.2321,-8.3908,2.8413,1.7989,3.8837,2.2809,3.4059,True,True,False,True,BGE-M3 vs EmbeddingGemma,2.84,1,narrower
+CLINC150,new_vs_new,bge_m3,embeddinggemma_300m,-2.9333,-1.6648,1.2685,-0.0787,2.6158,0.8852,1.6481,False,False,False,False,BGE-M3 vs EmbeddingGemma,1.27,0,narrower
+Emotion,new_vs_new,bge_m3,embeddinggemma_300m,-8.6858,-8.5788,0.107,-1.5462,1.7602,-0.9043,1.0658,False,False,False,False,BGE-M3 vs EmbeddingGemma,0.11,0,narrower
+Banking77,new_vs_new,bge_m3,jina_v5_nano_clf,-4.9053,-1.4394,3.4659,2.477,4.4548,2.8463,4.1139,True,True,False,True,BGE-M3 vs Jina v5 Nano,3.47,1,narrower
+MassiveIntent,new_vs_new,bge_m3,jina_v5_nano_clf,-12.245,-9.1543,3.0907,2.0483,4.133,2.5204,3.6581,True,True,False,True,BGE-M3 vs Jina v5 Nano,3.09,1,narrower
+CLINC150,new_vs_new,bge_m3,jina_v5_nano_clf,32.4954,8.762,-23.7333,-25.0806,-22.3861,-24.6908,-22.787,True,True,False,True,BGE-M3 vs Jina v5 Nano,23.73,1,narrower
+Emotion,new_vs_new,bge_m3,jina_v5_nano_clf,-44.4298,-44.3941,0.0357,-1.6176,1.6889,-0.6777,0.7007,False,False,False,False,BGE-M3 vs Jina v5 Nano,0.04,0,narrower
+Banking77,new_vs_new,qwen3_emb_06b,embeddinggemma_300m,-7.8977,-4.2045,3.6932,2.7043,4.6821,3.0925,4.3331,True,True,False,True,Qwen3 vs EmbeddingGemma,3.69,1,narrower
+MassiveIntent,new_vs_new,qwen3_emb_06b,embeddinggemma_300m,-4.3194,-3.1972,1.1222,0.0799,2.1646,0.5828,1.649,True,False,False,True,Qwen3 vs EmbeddingGemma,1.12,1,narrower
+CLINC150,new_vs_new,qwen3_emb_06b,embeddinggemma_300m,-2.1287,-1.1981,0.9306,-0.4167,2.2778,0.5796,1.2815,False,False,False,False,Qwen3 vs EmbeddingGemma,0.93,0,narrower
+Emotion,new_vs_new,qwen3_emb_06b,embeddinggemma_300m,6.8773,6.315,-0.5623,-2.2155,1.091,-1.4728,0.3399,False,False,False,False,Qwen3 vs EmbeddingGemma,0.56,0,narrower
+Banking77,new_vs_new,qwen3_emb_06b,jina_v5_nano_clf,-6.3325,-2.2511,4.0814,3.0925,5.0704,3.4334,4.7714,True,True,False,True,Qwen3 vs Jina v5 Nano,4.08,1,narrower
+MassiveIntent,new_vs_new,qwen3_emb_06b,jina_v5_nano_clf,-5.3323,-3.9607,1.3716,0.3292,2.414,0.8182,1.9111,True,False,False,True,Qwen3 vs Jina v5 Nano,1.37,1,narrower
+CLINC150,new_vs_new,qwen3_emb_06b,jina_v5_nano_clf,33.3,9.2287,-24.0713,-25.4186,-22.724,-25.0445,-23.1537,True,True,False,True,Qwen3 vs Jina v5 Nano,24.07,1,narrower
+Emotion,new_vs_new,qwen3_emb_06b,jina_v5_nano_clf,-28.8666,-29.5003,-0.6336,-2.2868,1.0196,-1.5546,0.2581,False,False,False,False,Qwen3 vs Jina v5 Nano,0.63,0,wider
+Banking77,new_vs_new,embeddinggemma_300m,jina_v5_nano_clf,1.5652,1.9535,0.3883,-0.6007,1.3772,0.0135,0.7563,False,False,False,False,EmbeddingGemma vs Jina v5 Nano,0.39,0,wider
+MassiveIntent,new_vs_new,embeddinggemma_300m,jina_v5_nano_clf,-1.0129,-0.7636,0.2494,-0.793,1.2918,-0.1471,0.6515,False,False,False,False,EmbeddingGemma vs Jina v5 Nano,0.25,0,narrower
+CLINC150,new_vs_new,embeddinggemma_300m,jina_v5_nano_clf,35.4287,10.4269,-25.0019,-26.3491,-23.6546,-25.9676,-24.062,True,True,False,True,EmbeddingGemma vs Jina v5 Nano,25.00,1,narrower
+Emotion,new_vs_new,embeddinggemma_300m,jina_v5_nano_clf,-35.744,-35.8153,-0.0713,-1.7246,1.5819,-0.7386,0.5686,False,False,False,False,EmbeddingGemma vs Jina v5 Nano,0.07,0,wider

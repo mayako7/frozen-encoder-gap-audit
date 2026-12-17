@@ -1,0 +1,7 @@
+﻿Pair,Banking77,MassiveIntent,CLINC150,Emotion
+BGE-M3 vs Qwen3,0.62,1.72,0.34,0.67
+BGE-M3 vs EmbeddingGemma,3.08,2.84,1.27,0.11
+BGE-M3 vs Jina v5 Nano,3.47,3.09,23.73,0.04
+Qwen3 vs EmbeddingGemma,3.69,1.12,0.93,0.56
+Qwen3 vs Jina v5 Nano,4.08,1.37,24.07,0.63
+EmbeddingGemma vs Jina v5 Nano,0.39,0.25,25.00,0.07

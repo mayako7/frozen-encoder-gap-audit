@@ -1,0 +1,8 @@
+pair_type,task,A_P_winner,B_W_winner,k_P_A_wins,k_W_B_wins,k_U_B_wins,k_opp_PtoW,q_hat,q_ci95_lo,q_ci95_hi,p_binom_gt075,p_bonf_3,pass_k69,k_opp_PtoU,k_rev_BtoA,k_both_ge1pp,mean_gP,gP_ci95_lo,gP_ci95_hi,mean_gW,gW_ci95_lo,gW_ci95_hi,mean_W_minus_P,diff_ci95_lo,diff_ci95_hi,sim6_P_lo,sim6_W_hi,both_sides_sim6_supported
+PRIMARY_LOCKED,Banking77Classification,simcse_unsup_bert,labse,80,77,80,77,0.9625,0.9059,1.0,3.4605742513701636e-07,1.038172275411049e-06,1,80,0,63,4.242,3.41,5.065,-1.828,-2.502,-1.157,-6.068,-6.578,-5.566,3.236,-1.006,1
+PRIMARY_LOCKED,MassiveIntentClassification,contriever,gtr_t5_base,77,75,80,72,0.9,0.8268,1.0,0.0006477478198720596,0.0019432434596161788,1,77,0,46,1.693,1.049,2.344,-2.491,-3.118,-1.861,-4.185,-4.741,-3.638,0.894,-1.72,1
+PRIMARY_LOCKED,Banking77Classification,contriever,gtr_t5_base,69,79,80,68,0.85,0.7683,1.0,0.022106220849586154,0.06631866254875846,0,69,0,37,1.042,0.497,1.598,-2.123,-2.571,-1.675,-3.164,-3.642,-2.687,0.373,-1.574,1
+SECONDARY_B77,Banking77Classification,simcse_unsup_bert,contriever,0,80,80,0,0.0,0.0,1.0,1.0,,0,0,0,0,-6.293,-7.05,-5.539,-8.388,-9.059,-7.723,-2.095,-2.48,-1.704,-7.214,-7.574,0
+SECONDARY_B77,Banking77Classification,simcse_unsup_bert,gtr_t5_base,0,80,80,0,0.0,0.0,1.0,1.0,,0,0,0,0,-5.251,-6.14,-4.367,-10.511,-11.22,-9.808,-5.26,-5.827,-4.711,-6.325,-9.639,0
+SECONDARY_B77,Banking77Classification,labse,contriever,0,80,80,0,0.0,0.0,1.0,1.0,,0,0,0,0,-10.535,-11.334,-9.705,-6.56,-7.222,-5.885,3.975,3.461,4.496,-11.522,-5.743,0
+SECONDARY_B77,Banking77Classification,labse,gtr_t5_base,0,80,80,0,0.0,0.0,1.0,1.0,,0,0,0,0,-9.493,-10.29,-8.682,-8.683,-9.33,-8.034,0.808,0.273,1.335,-10.474,-7.882,0

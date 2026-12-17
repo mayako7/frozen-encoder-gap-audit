@@ -1,0 +1,9 @@
+panel,B,fixed_delta_vs_B1_pp,fixed_ci95_lo,fixed_ci95_hi,tuned_delta_vs_B1_pp,tuned_ci95_lo,tuned_ci95_hi
+Banking77_SimCSE-U_vs_LaBSE_C10,1,0.0,,,0.0,,
+Banking77_SimCSE-U_vs_LaBSE_C10,3,-0.7305,,,0.5479,,
+Banking77_SimCSE-U_vs_LaBSE_C10,6,-0.7305,,,0.5479,,
+Banking77_SimCSE-U_vs_LaBSE_C10,12,-0.9713,-1.7133,-0.374,0.6832,0.2435,1.2351
+CLINC150_Primary2Pairs_C1,1,0.0,,,0.0,,
+CLINC150_Primary2Pairs_C1,3,0.1241,,,0.4324,,
+CLINC150_Primary2Pairs_C1,6,0.1811,,,0.4833,,
+CLINC150_Primary2Pairs_C1,12,0.2864,0.0393,0.5773,0.9268,0.3199,1.5706
