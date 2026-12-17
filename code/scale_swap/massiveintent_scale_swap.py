@@ -1,7 +1,7 @@
 from pathlib import Path
 """
 V11.6 Module B — MassiveIntent Counterfactual Scale Swap & Downstream User Matrix.
-Strictly obeys V11.6-Gemini.md Section 3:
+Follows the locked scale-swap protocol (Section 3):
 - Uses ONLY V11.5's 24 existing MassiveIntent episodes (exact restoration verified against checkpoints!).
 - A = mpnet_base, B = simcse_sup_bert, C0 = 0.1.
 - Fold-local multipliers via design116.scalars(train_a, train_b):

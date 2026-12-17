@@ -79,7 +79,7 @@ def main():
     hist_models = lock["historical_anchors"]
     all_models = new_models + hist_models  # 6 models
 
-    # Load Astra's complete_420.csv to cross-check the 4 historical anchor comparisons!
+    # Load complete_420.csv to cross-check the 4 historical anchor comparisons!
     astra_420_p = os.path.join(ROOT, "outputs", "v11_6", "NMI_Figures_Web_Handoff_Kit", "source", "complete_420.csv")
     df_420 = pd.read_csv(astra_420_p) if os.path.exists(astra_420_p) else None
 
